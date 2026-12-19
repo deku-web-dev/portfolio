@@ -331,7 +331,7 @@
           }, 2000);
         } else {
           statusText.style.color = '#d32f2f';
-          statusText.textContent = '❌ Ошибка отправки. Попробуйте позже.';
+          response.text().then(t => statusText.textContent = response.status + ' ' + t);
         }
       })
       .catch(err => {
