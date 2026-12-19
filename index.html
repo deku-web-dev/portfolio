@@ -293,7 +293,6 @@
     });
 
     // 3. Отправка через твой мостик Netlify в Telegram
-    const CHAT_ID = '5126957405';
     const URI_API = '/.netlify/functions/send-tg';
     const form = document.getElementById('tg-form');
     const statusText = document.getElementById('status');
@@ -316,7 +315,6 @@
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          chat_id: CHAT_ID,
           text: text
         })
       })
