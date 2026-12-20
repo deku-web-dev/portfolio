@@ -329,12 +329,12 @@
           }, 2000);
         } else {
           statusText.style.color = '#d32f2f';
-          response.text().then(t => statusText.textContent = response.status + ' ' + t);
+        statusText.textContent = '❌ Не получилось отправить. Попробуйте ещё раз';
         }
       })
       .catch(err => {
         statusText.style.color = '#d32f2f';
-        statusText.textContent = '❌ Ошибка сети: ' + err.message;
+        statusText.textContent = '❌ Нет связи. Проверьте интернет и попробуйте ещё раз';
       })
       .finally(() => {
         submitBtn.disabled = false;
